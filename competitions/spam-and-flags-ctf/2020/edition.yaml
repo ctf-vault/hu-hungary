@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: spam-and-flags-ctf-2020
+competition_id: spam-and-flags-ctf
+year: 2020
+name: SpamAndFlags 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-05-08'
+  end: '2020-05-10'
+statistics:
+  participant_count: 141
+  challenge_count: null
+references:
+- title: CTFtime event 970
+  url: https://ctftime.org/event/970/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpamAndFlags/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
