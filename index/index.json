@@ -5,72 +5,72 @@
         {
           "divisions": [],
           "name": "SpamAndFlags 2020",
-          "path": "competitions/spamandflags/2020",
+          "path": "competitions/spam-and-flags-ctf/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-001",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-001",
                   "name": "environmental_issues",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/001-environmental-issues",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/001-environmental-issues",
                   "slug": "001-environmental-issues"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-002",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-002",
                   "name": "hashing_at_home",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/002-hashing-at-home",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/002-hashing-at-home",
                   "slug": "002-hashing-at-home"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-003",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-003",
                   "name": "house_of_sweets",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/003-house-of-sweets",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/003-house-of-sweets",
                   "slug": "003-house-of-sweets"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-004",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-004",
                   "name": "nativity_scene",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/004-nativity-scene",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/004-nativity-scene",
                   "slug": "004-nativity-scene"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-005",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-005",
                   "name": "regulated_environmental_issues",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/005-regulated-environmental-issues",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/005-regulated-environmental-issues",
                   "slug": "005-regulated-environmental-issues"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-006",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-006",
                   "name": "secstore",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/006-secstore",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/006-secstore",
                   "slug": "006-secstore"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "spamandflags-2020-qualification-uncategorized-007",
+                  "id": "spam-and-flags-ctf-2020-qualification-uncategorized-007",
                   "name": "secstore2",
-                  "path": "competitions/spamandflags/2020/rounds/qualification/uncategorized/007-secstore2",
+                  "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification/uncategorized/007-secstore2",
                   "slug": "007-secstore2"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/spamandflags/2020/rounds/qualification"
+              "path": "competitions/spam-and-flags-ctf/2020/rounds/qualification"
             }
           ],
           "year": 2020
         }
       ],
-      "id": "spamandflags",
+      "id": "spam-and-flags-ctf",
       "name": "SpamAndFlags",
-      "path": "competitions/spamandflags"
+      "path": "competitions/spam-and-flags-ctf"
     }
   ],
   "schema_version": "1.0"
